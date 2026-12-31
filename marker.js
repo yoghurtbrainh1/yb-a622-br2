@@ -1,1 +1,1 @@
-export const MARK = 'OWNER-BRANCH-refs_heads_main';
+export const MARK = 'STRANGER-MAIN';
