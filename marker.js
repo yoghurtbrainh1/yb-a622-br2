@@ -1,1 +1,1 @@
-export const MARK = 'OWNER-BRANCH-refs_heads_main';
+export const MARK = 'OWNER-BRANCH-YB_STAGING_CAPS';
