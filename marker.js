@@ -1,1 +1,1 @@
-export const MARK = 'OWNER-MAIN-2';
+export const MARK = 'STRANGER-OTHER';
